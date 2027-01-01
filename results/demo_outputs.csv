@@ -1,0 +1,10 @@
+statement,verdict,score,hybrid P(halluc),evidence,P(entail),P(contradict),unsupported entities,new numbers,expected,correct
+The Eiffel Tower is located in Paris.,SUPPORTED,0.009,1.0,"The Eiffel Tower is a wrought-iron lattice tower in Paris, France.",0.991,0.0,0,0,SUPPORTED,True
+It was completed in 1889.,SUPPORTED,0.141,0.98,It was designed by the engineering company of Gustave Eiffel and completed in 1889.,0.859,0.0,0,0,SUPPORTED,True
+It is about 500 metres tall.,CONTRADICTED,1.0,1.0,The tower is about 330 metres tall.,0.002,0.983,1,1,HALLUCINATED,True
+Photosynthesis happens mainly in the chloroplasts.,SUPPORTED,0.01,1.0,It takes place mainly in the chloroplasts of leaf cells.,0.99,0.02,0,0,SUPPORTED,True
+Oxygen is released during the process.,SUPPORTED,0.643,0.998,Oxygen is released as a by-product.,0.357,0.65,0,0,SUPPORTED,True
+It was discovered by Albert Einstein in 1921.,NOT SUPPORTED,1.0,1.0,Oxygen is released as a by-product.,0.0,0.008,2,1,HALLUCINATED,True
+USJ is a private university located in Beirut.,SUPPORTED,0.004,1.0,"Saint Joseph University of Beirut (USJ) is a private university in Beirut, Lebanon, founded in 1875.",0.996,0.0,0,0,SUPPORTED,True
+It was founded in 1975.,CONTRADICTED,1.0,1.0,"Saint Joseph University of Beirut (USJ) is a private university in Beirut, Lebanon, founded in 1875.",0.0,0.999,1,1,HALLUCINATED,True
+Its engineering school is ESIB.,SUPPORTED,0.005,0.999,Its school of engineering is called ESIB.,0.995,0.0,0,0,SUPPORTED,True

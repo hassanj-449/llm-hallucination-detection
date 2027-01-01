@@ -1,0 +1,3 @@
+,answer_words_mean,answer_words_median,answer_in_doc_rate,doc_words_mean,doc_sentences_mean
+Supported (0),2.277,2.0,0.938,55.033,1.791
+Hallucinated (1),10.89,9.0,0.004,55.033,1.791

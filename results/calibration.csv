@@ -1,0 +1,6 @@
+Model,Brier,ECE
+M0 Answer-only control,0.1053,0.1571
+M1 Baseline (lexical+NER+LR),0.0196,0.0227
+M2 BiLSTM (tuned),0.0833,0.055
+M5 BERT-tiny fine-tuned,0.0589,0.0217
+M6 Hybrid verifier,0.0108,0.0105

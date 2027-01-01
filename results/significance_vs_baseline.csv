@@ -1,0 +1,8 @@
+Model,F1 - F1(baseline),CI low,CI high,vs baseline
+M0 Answer-only control,-0.064,-0.0879,-0.0401,worse
+M2 BiLSTM (tuned),-0.074,-0.0996,-0.05,worse
+M3 Sentence-BERT similarity,-0.3104,-0.3216,-0.2984,worse
+M4 NLI verification,-0.3216,-0.3362,-0.3069,worse
+M5 BERT-tiny fine-tuned,-0.0454,-0.066,-0.0252,worse
+M6 Hybrid verifier,0.008,-0.0016,0.0199,no reliable difference
+M7 Statement-mode verifier,-0.265,-0.3102,-0.2232,worse

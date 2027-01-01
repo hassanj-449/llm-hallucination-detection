@@ -1,0 +1,21 @@
+,seconds
+load pretrained models (s),17.7
+"lexical features, train (2800 rows) (s)",4.7
+"ner features, train (2800 rows) (s)",7.5
+"sbert features, train (2800 rows) (s)",164.8
+"nli features, train (2800 rows) (s)",2979.4
+"lexical features, val (600 rows) (s)",0.5
+"ner features, val (600 rows) (s)",0.6
+"sbert features, val (600 rows) (s)",35.8
+"nli features, val (600 rows) (s)",650.1
+"lexical features, test (600 rows) (s)",0.5
+"ner features, test (600 rows) (s)",0.6
+"sbert features, test (600 rows) (s)",36.7
+"nli features, test (600 rows) (s)",574.6
+LSTM KerasTuner search (s),606.1
+BERT-tiny fine-tuning lr=5e-05 (s),222.7
+BERT-tiny fine-tuning lr=0.0002 (s),239.8
+"lexical features, challenge (471 rows) (s)",0.3
+"ner features, challenge (471 rows) (s)",0.2
+"sbert features, challenge (471 rows) (s)",28.6
+"nli features, challenge (471 rows) (s)",486.8
